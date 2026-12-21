@@ -19,7 +19,7 @@ Projeto de extensão da UNINTER (Bacharelado em Sistemas de Informação), alinh
 Clique para abrir cada arquivo:
 
 <p align="center">
-  <a href="guia-da-professora.pdf">
+  <a href="DETETIVES GUIA.pdf">
     <img src="https://img.shields.io/badge/Guia_da_Professora-Abrir_PDF-1F4E79?style=for-the-badge" alt="Guia da Professora">
   </a>
   <a href="fichas-de-desafio.pdf">
