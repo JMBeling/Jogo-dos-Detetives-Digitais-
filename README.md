@@ -20,25 +20,25 @@ Clique para abrir cada arquivo:
 
 <p align="center">
   <a href="DETETIVES GUIA.pdf">
-    <img src="https://img.shields.io/badge/Guia_da_Professora-Abrir_PDF-1F4E79?style=for-the-badge" alt="Manual de Instruções">
+    <img src="https://img.shields.io/badge/Manual_de_Instruções-Abrir_PDF-1F4E79?style=for-the-badge" alt="Manual de Instruções">
   </a>
   <a href="FICHAS-1-4.pdf">
-    <img src="https://img.shields.io/badge/Fichas_de_Desafio-Abrir_PDF-2E7D32?style=for-the-badge" alt="Fichas de Desafio 1 - 4">
+    <img src="https://img.shields.io/badge/Fichas_de_Desafio_1|4-Abrir_PDF-2E7D32?style=for-the-badge" alt="Fichas de Desafio 1 - 4">
   </a>
    <a href="FICHAS-5-8.pdf">
-    <img src="https://img.shields.io/badge/Fichas_de_Desafio-Abrir_PDF-2E7D32?style=for-the-badge" alt="Fichas de Desafio 5 - 8">
+    <img src="https://img.shields.io/badge/Fichas_de_Desafio_5|8-Abrir_PDF-2E7D32?style=for-the-badge" alt="Fichas de Desafio 5 - 8">
   </a>
 </p>
 
 <p align="center">
     <a href="FICHAS-9-12.pdf">
-    <img src="https://img.shields.io/badge/Fichas_de_Desafio-Abrir_PDF-2E7D32?style=for-the-badge" alt="Fichas de Desafio 9 - 12">
+    <img src="https://img.shields.io/badge/Fichas_de_Desafio_9|12-Abrir_PDF-2E7D32?style=for-the-badge" alt="Fichas de Desafio 9 - 12">
   </a>
   <a href="CERTIFICADO-FRENTE.pdf">
-    <img src="https://img.shields.io/badge/Certificados-Abrir_PDF-C62828?style=for-the-badge" alt="Certificados Frente">
+    <img src="https://img.shields.io/badge/Certificados_Frente-Abrir_PDF-C62828?style=for-the-badge" alt="Certificados Frente">
   </a>
   <a href="CERTIFICADO-VERSO.pdf">
-    <img src="https://img.shields.io/badge/Certificados-Abrir_PDF-C62828?style=for-the-badge" alt="Certificados Verso">
+    <img src="https://img.shields.io/badge/Certificados_Verso-Abrir_PDF-C62828?style=for-the-badge" alt="Certificados Verso">
   </a>
 </p>
 
